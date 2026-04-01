@@ -1,0 +1,5 @@
+# harness.manifest -- which modules to install
+# One module name per line. Must match a directory under modules/.
+# Lines starting with # are comments. Blank lines are ignored.
+
+pipeline
